@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- Incoming AI/ML SWE Intern @ Microsoft
+- Incoming AI/ML SWE Intern @ Microsoft <img src="https://api.iconify.design/logos/microsoft-icon.svg" width="16" height="16" alt="Microsoft" />
 - Computer Science and Data Science @ UC Berkeley
 - Enjoy building in AI, machine learning, full-stack systems, music technology, and climate action.
 
@@ -23,8 +23,7 @@ Here are some ideas to get you started:
 ## Some things I've built
 
 
-**Texture**
-
+**Texture**\
 [Texture](https://www.textureai.app/), an active AI music production collaborator. You direct, it executes. It challenges Suno's push to brand AI as a way to skip the little bits of music. I think AI can be the ramp that keeps people making music and helps beginners pick it up, launching songs while keeping the power to edit and shape in your hands.
 
 **Music Clipboard (AI + DAWs)**  
@@ -48,7 +47,7 @@ Visit now at [jamguide.org](https://jamguide.org)
 
 ## Tech Stack
 
-- **Languages:** Python, Java, SQL, Javascript/TS
+- **Languages:** Python, Java, SQL, Javascript/Typescript
 - **ML:** PyTorch, scikit-learn  
 - **Code frameworks:** FastAPI, Node.js, React, Next.js
 - **Data Science:** PostgreSQL, Pandas, NumPy, Matplotlib, Seaborn, Requests
