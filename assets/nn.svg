@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0.5 48 48">
+  <path d="M7 10L24 15 M7 10L24 33
+           M7 24L24 15 M7 24L24 33
+           M7 38L24 15 M7 38L24 33
+           M24 15L41 24 M24 33L41 24"
+        stroke="#60A5FA" stroke-width="1.8" fill="none"/>
+  <g fill="#60A5FA">
+    <circle cx="7" cy="10" r="4"/>
+    <circle cx="7" cy="24" r="4"/>
+    <circle cx="7" cy="38" r="4"/>
+    <circle cx="24" cy="15" r="4"/>
+    <circle cx="24" cy="33" r="4"/>
+    <circle cx="41" cy="24" r="4"/>
+  </g>
+</svg>
