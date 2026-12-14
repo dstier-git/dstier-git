@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- Incoming AI/ML SWE Intern @ Microsoft <img src="https://api.iconify.design/logos/microsoft-icon.svg" width="16" height="16" alt="Microsoft" />
+- Incoming AI/ML SWE Intern @ Microsoft <img src="./assets/microsoft.svg" width="20" align="absmiddle" />
 - Computer Science and Data Science @ UC Berkeley
 - Enjoy building in AI, machine learning, full-stack systems, music technology, and climate action.
 
