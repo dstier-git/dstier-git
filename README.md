@@ -14,8 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Computer Science and Data Science @ UC Berkeley  
-Building at the intersection of machine learning, full-stack systems, music technology, and climate action.
+- Incoming AI/ML SWE Intern @ Microsoft
+- Computer Science and Data Science @ UC Berkeley
+- Enjoy building in AI, machine learning, full-stack systems, music technology, and climate action.
 
 ---
 
