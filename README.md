@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - Incoming AI/ML SWE Intern @ Microsoft <img src="./assets/microsoft.svg" width="20" align="absmiddle" />
-- Computer Science and Data Science @ UC Berkeley
-- Enjoy building in AI, machine learning, full-stack systems, music technology, and climate action.
+- Computer Science and Data Science @ UC Berkeley <img src="https://a.espncdn.com/i/teamlogos/ncaa/500-dark/25.png" width="24" align="absmiddle" />
+- Enjoy building in AI, machine learning, full-stack systems, music technology, and climate action. 🤖
 
 ---
 
